@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="E2E Test Suite" parallel="classes" thread-count="3" verbose="1">
+
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg" />
+    </listeners>
+
+    <parameter name="browser" value="chrome" />
+    <parameter name="environment" value="test" />
+
+    <test name="All Tests" preserve-order="false">
+        <packages>
+            <package name="com.solidgate.e2e.tests.*" />
+        </packages>
+    </test>
+
+</suite>
